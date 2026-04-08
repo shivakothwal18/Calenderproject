@@ -1,0 +1,9 @@
+@echo off
+echo Starting Ghaṭī - Vedic Calendar Application...
+if not exist "node_modules" (
+    echo Installing dependencies...
+    call npm install
+)
+echo Starting the development server...
+call npm run dev -- --open
+pause
